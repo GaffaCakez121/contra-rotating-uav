@@ -1,4 +1,8 @@
-# Contra-rotating UAV | Propulsion and wake interaction
+# Contra-rotating propellers and their effect on thrust
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#propulsion) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 At 5,000 m and 2,000 rpm, the Fluent and CRotor estimates differ by 8 N at 100 m/s and 185 N at 120 m/s. That is where the performance estimate needs a closer check.
 
