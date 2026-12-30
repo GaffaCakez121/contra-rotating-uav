@@ -6,7 +6,7 @@
 
 At 5,000 m and 2,000 rpm, the Fluent and CRotor estimates differ by 8 N at 100 m/s and 185 N at 120 m/s. That is where the performance estimate needs a closer check.
 
-[Technical study, portfolio pages 12–14](study.pdf) · [Matched thrust points](thrust.csv)
+[Portfolio pages 22–26](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=22) · [Standalone study](study.pdf) · [Matched thrust points](thrust.csv)
 
 ![Contra-rotating UAV | Propulsion and wake interaction](assets/studies/LES-wake.png)
 
